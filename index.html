@@ -1,45 +1,45 @@
 <!DOCTYPE html>
 <html lang="en">
-
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Rock Paper Scissors</title>
+    <title>Rock Paper Scissors | Pro Edition</title>
     <link rel="stylesheet" href="style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;700&display=swap" rel="stylesheet">
 </head>
-
 <body>
     <h1>Rock Paper Scissors</h1>
-    <div class="choices">
-        <div class="choice" id="rock">
-            <img src="rock.png" alt="">
-        </div>
-        <div class="choice" id="paper">
-            <img src="paper.png" alt="">
-        </div>
-        <div class="choice" id="scissors">
-            <img src="scissors.png" alt="">
-        </div>
-    </div>
 
-    <div class="scoreboard">
-        <div class="score">
-            <p id="User-Score">0</p>
-            <p>You</p>
+    <main class="container">
+        <div class="high-score-con">
+            <p class="label" style="color: #ffb800; margin-bottom: 5px;">Best Score</p>
+            <p id="High-Score">0</p>
         </div>
-        <div class="score">
-            <p id="Computer-score">0</p>
-            <p>Comp</p>
-        </div>
-    </div>
 
-    <div class="msg-con">
-        <br>
-        <p id="msg1">Chosen Options </p>
-        <br>
-        <p id="msg">Play Your Move</p>
-    </div>
+        <div class="choices">
+            <div class="choice" id="rock" title="Rock"><img src="rock.png" alt="Rock"></div>
+            <div class="choice" id="paper" title="Paper"><img src="paper.png" alt="Paper"></div>
+            <div class="choice" id="scissors" title="Scissors"><img src="scissors.png" alt="Scissors"></div>
+        </div>
+
+        <div class="scoreboard">
+            <div class="score">
+                <p id="User-Score">0</p>
+                <p class="label">You</p>
+            </div>
+            <div class="score">
+                <p id="Computer-score">0</p>
+                <p class="label">Comp</p>
+            </div>
+        </div>
+
+        <div class="msg-con">
+            <p id="msg1">Pick an option to start!</p>
+            <p id="msg">Play Your Move</p>
+            <button id="reset-btn" class="reset-btn">Restart Game</button>
+        </div>
+    </main>
+
     <script src="app.js"></script>
 </body>
-
 </html>
