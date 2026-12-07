@@ -1,43 +1,47 @@
-# Rock-Paper-Scissors Game 🎮
+# Rock Paper Scissors ✊✋✌️
 
-A classic, interactive Rock-Paper-Scissors game built using **HTML5, CSS3, and JavaScript**. This project was developed to practice DOM manipulation and event-driven programming.
+An interactive browser-based Rock Paper Scissors game built using HTML, CSS and JavaScript.
 
-### 🔗 Live Demo
-Check out the live game here: [**https://divyasai0629-ux.github.io/Rock-Paper-Scissors/**](https://divyasai0629-ux.github.io/Rock-Paper-Scissors/)
+## Features
 
----
+- Play Rock, Paper and Scissors against the computer
+- Random computer choices
+- Automatic winner determination
+- Score tracking
+- Interactive game messages
+- Responsive user interface
 
-### 🚀 Features
-* **Real-time Score Tracking:** Keeps track of both the user and computer scores.
-* **Interactive UI:** Hover effects and dynamic messages based on game results.
-* **Responsive Design:** Optimized for both desktop and mobile browsers.
+## Technologies Used
 
----
+- HTML5
+- CSS3
+- JavaScript
 
-### 🛠️ Technologies Used
-* **HTML5:** Structure and content.
-* **CSS3:** Styling and layout animations.
-* **JavaScript (ES6):** Game logic, score management, and DOM manipulation.
+## How to Play
 
----
+1. Open the game using the live demo.
+2. Choose Rock, Paper or Scissors.
+3. The computer makes a random choice.
+4. The winner of the round is displayed.
+5. Scores are updated as you continue playing.
 
-### 📂 How to Run Locally
-1. Clone the repository:
+## How to Run Locally
+
+1. Clone this repository:
    ```bash
-   git clone [https://github.com/divyasai0629-ux/Rock-Paper-Scissors.git](https://github.com/divyasai0629-ux/Rock-Paper-Scissors.git)
+   git clone https://github.com/divyasai0629-ux/Rock-Paper-Scissors.git
+   ```
+2. Open the project folder.
+3. Open `index.html` in your browser.
 
-2. Navigate to the project folder:
+## Live Demo
 
-Bash
-cd Rock-Paper-Scissors
-3.Open index.html in your favorite web browser.
+[Play Rock Paper Scissors](https://divyasai0629-ux.github.io/Rock-Paper-Scissors/)
 
-🧠 Logic Overview
-The game uses Math.random() to generate a choice for the computer and compares it against the user's input to determine the winner based on standard game rules:
+## Learning Outcomes
 
-Rock beats Scissors
-
-Scissors beats Paper
-
-Paper beats Rock
- 
+- JavaScript conditional statements
+- Event handling
+- Random number generation
+- DOM manipulation
+- Basic game logic
